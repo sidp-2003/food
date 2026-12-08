@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Larder — Good Food, Delivered Fresh</title>
+<meta name="description" content="Gourmet food and groceries from small producers, delivered fresh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<div class="loader"><i></i></div>
+<div id="site-header"></div>
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow reveal">Free delivery over $50</span>
+      <h1 class="reveal d1">Real food, <em>delivered</em> fresh.</h1>
+      <p class="reveal d2">Small-batch pantry staples, just-baked bread and seasonal produce from independent makers and local farms. Packed with care and at your door next day.</p>
+      <div class="hero-cta reveal d3"><a href="shop.html" class="btn btn-primary">Shop the larder →</a><a href="about.html" class="btn btn-ghost">Meet our makers</a></div>
+      <div class="hero-stats reveal d4">
+        <div><strong data-count="150" data-suffix="+">0</strong><span>Small producers</span></div>
+        <div><strong data-count="40" data-suffix="K+">0</strong><span>Happy households</span></div>
+        <div><strong data-count="4" data-suffix=".9★">0</strong><span>Average rating</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-plate"></div>
+      <div class="hero-item i1" data-art="7"></div>
+      <div class="hero-item i2" data-art="1"></div>
+      <div class="hero-item i3" data-art="5"></div>
+      <div class="hero-item i4" data-art="3"></div>
+      <div class="float-badge f1">🌱 <span><b>Locally</b> sourced</span></div>
+      <div class="float-badge f2">🥖 <span>Baked <b>same day</b></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="trust"><div class="container trust-grid">
+  <div class="trust-item reveal"><div class="ic">🚚</div><div><h4>Next-day delivery</h4><p>Order by 3pm</p></div></div>
+  <div class="trust-item reveal d1"><div class="ic">❄️</div><div><h4>Cold-chain packed</h4><p>Fresh on arrival</p></div></div>
+  <div class="trust-item reveal d2"><div class="ic">♻️</div><div><h4>Plastic-free</h4><p>Compostable packaging</p></div></div>
+  <div class="trust-item reveal d3"><div class="ic">💚</div><div><h4>Freshness promise</h4><p>Not happy? We’ll refund</p></div></div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head reveal"><span class="eyebrow">Shop by category</span><h2>Stock your <em>larder</em></h2><p>From the farm box to the breakfast table.</p></div>
+  <div class="room-grid" id="roomGrid"></div>
+</div></section>
+
+<section class="section" style="padding-top:10px"><div class="container">
+  <div class="section-head reveal"><span class="eyebrow">Shop by diet</span><h2>Food that fits <em>your way</em> of eating</h2></div>
+  <div class="diet-grid">
+    <a href="shop.html?diet=Organic" class="diet-card reveal"><span class="em">🌿</span><h3>Organic</h3><p>Certified and grown without synthetic pesticides.</p></a>
+    <a href="shop.html?diet=Vegan" class="diet-card reveal d1"><span class="em">🥕</span><h3>Vegan</h3><p>100% plant-based and delicious.</p></a>
+    <a href="shop.html?diet=Gluten-free" class="diet-card reveal d2"><span class="em">🌾</span><h3>Gluten-free</h3><p>Naturally free from gluten.</p></a>
+    <a href="shop.html?max=10" class="diet-card reveal d3"><span class="em">🏷️</span><h3>Under $10</h3><p>Everyday favourites that won’t break the bank.</p></a>
+  </div>
+</div></section>
+
+<section class="section" style="background:var(--surface);border-block:1px solid var(--line)"><div class="container">
+  <div class="section-head reveal"><span class="eyebrow">Customer favourites</span><h2>The ones people <em>keep reordering</em></h2><p>Our most loved bakes, jars and boxes.</p></div>
+  <div class="product-grid" id="bestGrid"></div>
+  <div style="text-align:center;margin-top:46px" class="reveal"><a href="shop.html" class="btn btn-ghost">View all products</a></div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="banner reveal">
+    <div><span class="eyebrow">Subscribe &amp; save</span><h2>Never run out of <em>the good stuff</em></h2><p>Set up a regular delivery of your favourites and save 10% every time. Skip, swap or cancel whenever you like — no fuss.</p>
+      <div class="code">FRESH10</div><br><a href="shop.html" class="btn btn-light">Start a subscription →</a></div>
+    <div class="banner-art"><div data-art="11" style="width:46%"></div><div data-art="3" style="width:26%"></div></div>
+  </div>
+</div></section>
+
+<section class="section" style="padding-top:10px"><div class="container">
+  <div class="section-head reveal"><span class="eyebrow">How it works</span><h2>From the farm to <em>your door</em></h2></div>
+  <div class="steps">
+    <div class="step reveal"><h3>Choose what you love</h3><p>Browse hundreds of products from independent makers and local farms.</p></div>
+    <div class="step reveal d1"><h3>We pick &amp; pack with care</h3><p>Everything is packed fresh in cold-chain, plastic-free boxes on the day.</p></div>
+    <div class="step reveal d2"><h3>Delivered next day</h3><p>Order by 3pm and it’s at your door tomorrow, in a time that suits you.</p></div>
+  </div>
+</div></section>
+
+<section class="section" style="background:var(--bg-2)"><div class="container">
+  <div class="section-head reveal"><span class="eyebrow">Reviews</span><h2>Loved at <em>kitchen tables</em></h2></div>
+  <div class="rev-wrap reveal"><div class="rev-track" id="revTrack">
+    <div class="rev-card"><div class="stars">★★★★★</div><p>“The sourdough arrived still smelling of the oven. Honestly better than our local bakery.”</p><div class="rev-user"><div class="avatar">N</div><div><b>Nina P.</b><small>Verified buyer</small></div></div></div>
+    <div class="rev-card"><div class="stars">★★★★★</div><p>“The veg box has changed how we cook. Everything is so fresh and the packaging is lovely.”</p><div class="rev-user"><div class="avatar">D</div><div><b>Dev &amp; Ana</b><small>Verified buyer</small></div></div></div>
+    <div class="rev-card"><div class="stars">★★★★★</div><p>“Best olive oil I’ve ever had. We’ve subscribed so we never run out.”</p><div class="rev-user"><div class="avatar">M</div><div><b>Marco R.</b><small>Verified buyer</small></div></div></div>
+    <div class="rev-card"><div class="stars">★★★★☆</div><p>“The matcha is vibrant and smooth. Delivery was quick and everything arrived cold.”</p><div class="rev-user"><div class="avatar">Y</div><div><b>Yuki T.</b><small>Verified buyer</small></div></div></div>
+    <div class="rev-card"><div class="stars">★★★★★</div><p>“The wildflower honey is incredible. The kids ask for it on everything.”</p><div class="rev-user"><div class="avatar">S</div><div><b>Sarah W.</b><small>Verified buyer</small></div></div></div>
+  </div><div class="dots" id="revDots"></div></div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="cta reveal"><h2>Join the <em>Larder</em> list</h2><p>Get 10% off your first order, plus seasonal recipes, new arrivals and early access to limited batches.</p>
+    <form class="news-form" id="newsForm"><input type="email" placeholder="Your email address" required aria-label="Email"><button class="btn btn-primary">Subscribe</button></form><div class="news-msg" id="newsMsg"></div></div>
+</div></section>
+<div id="site-footer"></div>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

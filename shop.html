@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop — Larder</title>
+<meta name="description" content="Browse all Larder food and groceries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="shop">
+<div class="loader"><i></i></div>
+<div id="site-header"></div>
+<section class="shop-head"><div class="container">
+  <div class="deliver-strip">
+    <span class="ds-pin">📍</span>
+    <div class="ds-text"><b>Delivering to <button class="ds-zip" id="zipShow" title="Change postcode">11201</button><input class="ds-in" id="zipIn" maxlength="10" aria-label="Postcode"></b><small>Next-day delivery · order by 3pm</small></div>
+    <div class="ds-right"><span>🚚 Free delivery over $50</span><span>❄️ Cold-chain packed</span></div>
+  </div>
+  <label class="bigsearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="search" type="search" placeholder="Search for olive oil, sourdough, coffee…" aria-label="Search"></label>
+  <div class="cat-rail" id="catRail"></div>
+</div></section>
+
+<section class="section" style="padding-top:34px"><div class="container shop-layout">
+  <aside class="filters" id="filters">
+    <div class="f-block"><h4>Diet</h4><div id="dietList"></div></div>
+    <div class="f-block"><h4>Price</h4>
+      <div id="priceList">
+        <label class="f-row"><input type="radio" name="pr" data-min="" data-max="" checked><span>Any price</span></label>
+        <label class="f-row"><input type="radio" name="pr" data-min="0" data-max="10"><span>Under $10</span></label>
+        <label class="f-row"><input type="radio" name="pr" data-min="10" data-max="15"><span>$10 – $15</span></label>
+        <label class="f-row"><input type="radio" name="pr" data-min="15" data-max="20"><span>$15 – $20</span></label>
+        <label class="f-row"><input type="radio" name="pr" data-min="20" data-max=""><span>$20 &amp; above</span></label>
+      </div>
+      <div class="f-minmax"><div class="pf-box"><span>$</span><input type="number" id="minP" min="0" placeholder="Min" inputmode="numeric" aria-label="Minimum price"></div><em>to</em><div class="pf-box"><span>$</span><input type="number" id="maxP" min="0" placeholder="Max" inputmode="numeric" aria-label="Maximum price"></div></div>
+    </div>
+    <div class="f-block"><h4>More</h4>
+      <label class="f-row"><input type="checkbox" id="onSale"><span>On offer</span></label>
+      <label class="f-row"><input type="checkbox" id="topRated"><span>4.5★ &amp; above</span></label>
+    </div>
+    <button type="button" class="pf-clear" id="resetAll">Reset all filters</button>
+  </aside>
+
+  <div class="results">
+    <div class="res-bar"><p id="count"></p>
+      <div class="res-tools"><button class="btn btn-ghost btn-sm" id="fToggle">Filters</button>
+        <select class="input" id="sort" aria-label="Sort"><option value="featured">Sort: Recommended</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="rating">Top rated</option></select></div></div>
+    <div id="shopGrid"></div>
+  </div>
+
+  <aside class="mini" id="miniCart"></aside>
+</div></section>
+<a href="cart.html" class="fab" id="fab" hidden></a>
+<div id="site-footer"></div>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
